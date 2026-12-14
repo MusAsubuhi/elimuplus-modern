@@ -1,9 +1,9 @@
 {
   "_readme": "SINGLE SOURCE OF TRUTH for numbers, dates and names shown on the site. Edit values here, then run: node build-facts.js . Pages hold <!--f:key-->value<!--/f--> markers that the script fills. Add :cap after the key for a capitalised start, e.g. <!--f:cohorts_word:cap-->. Check without writing: node build-facts.js --check",
-  "_updated": "2026-11-25",
+  "_updated": "2026-12-14",
   "people_total": "85",
-  "cohorts_word": "seven",
-  "ke358_cohorts_word": "six",
+  "cohorts_word": "nine",
+  "ke358_cohorts_word": "eight",
   "newest_partner": "KE740 GNCA Mtongwe",
   "mtongwe_size": "13",
   "mtongwe_size_word": "thirteen",
